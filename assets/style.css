@@ -1,0 +1,110 @@
+/* ==============================
+   General
+============================== */
+
+.main{
+
+    background:#f5f7fa;
+
+}
+
+
+/* ==============================
+   Main Title
+============================== */
+
+h1{
+
+    color:#0F4C81;
+
+    font-weight:700;
+
+}
+
+
+/* ==============================
+   Sidebar
+============================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#0F4C81;
+
+}
+
+
+/* Sidebar text */
+
+section[data-testid="stSidebar"] *{
+
+    color:white;
+
+}
+
+
+/* ==============================
+   Buttons
+============================== */
+
+.stButton>button{
+
+    width:100%;
+
+    background:#00B894;
+
+    color:white;
+
+    border-radius:10px;
+
+    border:none;
+
+    font-size:16px;
+
+    padding:12px;
+
+}
+
+.stButton>button:hover{
+
+    background:#019875;
+
+}
+
+
+/* ==============================
+   Text Input
+============================== */
+
+.stTextInput input{
+
+    border-radius:10px;
+
+}
+
+
+/* ==============================
+   Number Input
+============================== */
+
+.stNumberInput input{
+
+    border-radius:10px;
+
+}
+
+
+/* ==============================
+   Metric Cards
+============================== */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0px 3px 10px rgba(0,0,0,.15);
+
+}
